@@ -1,0 +1,11 @@
+class Solution(object):
+    def toHex(self, num):
+        if num==0:
+            return "0"
+        s="0123456789abcdef"
+        ans=""
+        num &= 0xffffffff
+        while num:
+            ans=s[num & 15]+ans
+            num>>=4
+        return ans
