@@ -1,0 +1,15 @@
+class Solution:
+    def calculate(self, s):
+        stack,num,op=[],0,'+'
+        for c in s+'+':
+            if c.isdigit():
+                num=num*10+int(c)
+            elif c in '+-*/':
+                if op=='+': stack.append(num)
+                elif op=='-': stack.append(-num)
+                elif op=='*': stack.append(stack.pop() * num)
+                else:
+                    a=stack.pop()
+                    stack.append(abs(a)//num*(1 if a>=0 else -1))
+                op,num=c,0
+        return sum(stack)
