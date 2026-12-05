@@ -1,0 +1,14 @@
+class Solution(object):
+    def findRelativeRanks(self, score):
+        s=sorted(score,reverse=True)
+        d={}
+        for i,x in enumerate(s):
+            if i==0:
+                d[x]="Gold Medal"
+            elif i==1:
+                d[x]="Silver Medal"
+            elif i==2:
+                d[x]="Bronze Medal"
+            else:
+                d[x]=str(i+1)
+        return [d[x] for x in score]
