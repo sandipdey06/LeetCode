@@ -1,0 +1,15 @@
+class Solution(object):
+    def minimumAverageDifference(self, nums):
+        total=sum(nums)
+        left=0
+        ans=float('inf')
+        res=0
+        for i in range(len(nums)):
+            left+=nums[i]
+            right=total-left
+            a=left//(i+1)
+            b=right//(len(nums)-i-1) if i!=len(nums)-1 else 0
+            if abs(a-b)<ans:
+                ans=abs(a-b)
+                res=i
+        return res
