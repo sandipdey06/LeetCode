@@ -1,0 +1,6 @@
+class Solution(object):
+    def getConcatenation(self, nums):
+        num=nums[:]
+        for i in range(len(nums)):
+            num.append(nums[i])
+        return num
