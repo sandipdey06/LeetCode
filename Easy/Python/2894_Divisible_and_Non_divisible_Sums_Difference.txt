@@ -1,0 +1,9 @@
+class Solution(object):
+    def differenceOfSums(self, n, m):
+        sum=0
+        for i in range (n+1):
+            if i%m!=0:
+                sum+=i
+            else:
+                sum-=i
+        return sum
