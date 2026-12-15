@@ -1,0 +1,5 @@
+class Solution(object):
+    def majorityElement(self, nums):
+        nums.sort()
+        count=nums[len(nums)//2]
+        return count

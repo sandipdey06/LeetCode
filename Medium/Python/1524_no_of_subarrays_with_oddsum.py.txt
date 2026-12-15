@@ -1,0 +1,14 @@
+class Solution(object):
+    def numOfSubarrays(self, arr):
+        e,o=1,0
+        s=ans=0
+        mod=10**9+7
+        for x in arr:
+            s+=x
+            if s%2:
+                ans+=e
+                o+=1
+            else:
+                ans+=o
+                e+=1
+        return ans%mod

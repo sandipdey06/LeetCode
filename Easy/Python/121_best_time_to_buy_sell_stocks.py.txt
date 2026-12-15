@@ -1,0 +1,8 @@
+class Solution(object):
+    def maxProfit(self, prices):
+        m=prices[0]
+        profit=0
+        for p in prices:
+            m=min(m,p)
+            profit=max(profit,p-m)
+        return profit
