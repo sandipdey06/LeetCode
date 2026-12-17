@@ -1,0 +1,10 @@
+class Solution(object):
+    def maxProduct(self, nums):
+        maxi=mini=ans=nums[0]
+        for i in nums[1:]:
+            if i<0:
+                maxi,mini=mini,maxi
+            maxi=max(i,maxi*i)
+            mini=min(i,mini*i)
+            ans=max(ans,maxi)
+        return ans
