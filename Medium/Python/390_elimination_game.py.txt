@@ -1,0 +1,8 @@
+class Solution(object):
+    def lastRemaining(self, n):
+        arr=list(range(1,n+1))
+        while len(arr)>1:
+            arr=arr[1::2]
+            if len(arr)>1:
+                arr=arr[::-1][1::2][::-1]
+        return arr[0]
