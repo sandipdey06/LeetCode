@@ -1,0 +1,10 @@
+class Solution(object):
+    def minElement(self, nums):
+        arr=[]
+        for i in nums:
+            s=0 
+            while i>0:
+                s+=i%10
+                i//=10
+            arr.append(s)
+        return min(arr)
