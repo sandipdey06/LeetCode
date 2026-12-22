@@ -1,0 +1,8 @@
+class Solution(object):
+    def minDeletion(self, s, k):
+        #return int(len(set(s))-k)
+        freq=[]
+        for i in set(s):
+            freq.append(s.count(i))
+        freq.sort(reverse=True)
+        return len(s)-sum(freq[:k])
