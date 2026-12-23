@@ -1,0 +1,10 @@
+class Solution(object):
+    def relativeSortArray(self, arr1, arr2):
+        ans=[]
+        for i in arr2:
+            for j in range(arr1.count(i)):
+                ans.append(i)
+        for i in sorted(arr1):
+            if i not in arr2:
+                ans.append(i)
+        return ans
