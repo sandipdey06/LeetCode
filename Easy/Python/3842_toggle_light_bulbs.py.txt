@@ -1,0 +1,9 @@
+class Solution(object):
+    def toggleLightBulbs(self, bulbs):
+        ans=[]
+        for i in range(len(bulbs)):
+            c=bulbs.count(bulbs[i])
+            if c%2!=0 and bulbs[i] not in ans:
+                ans.append(bulbs[i])
+        ans.sort()
+        return ans
