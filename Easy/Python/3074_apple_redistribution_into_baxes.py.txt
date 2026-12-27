@@ -1,0 +1,10 @@
+class Solution(object):
+    def minimumBoxes(self, apple, capacity):
+        capacity.sort(reverse=True)
+        s=sum(apple)
+        count=0
+        for i in capacity:
+            s-=i
+            count+=1
+            if s<=0:
+                return count
