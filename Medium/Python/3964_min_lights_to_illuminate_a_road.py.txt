@@ -1,0 +1,16 @@
+class Solution(object):
+    def minLights(self, lights):
+        n=len(lights)
+        vis=[0]*n
+        for i, v in enumerate(lights):
+            for j in range(max(0, i-v), min(n, i+v+1)):
+                if v>0:
+                    vis[j]=1
+        ans=i=0
+        while i<n:
+            if vis[i]:
+                i+=1
+            else:
+                ans+=1
+                i+=3
+        return ans
