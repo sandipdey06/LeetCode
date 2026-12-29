@@ -1,0 +1,11 @@
+class Solution(object):
+    def sortString(self, s):
+        ans=""
+        while s:
+            for i in sorted(set(s)):
+                ans+=i
+                s=s.replace(i,"",1)
+            for i in sorted(set(s), reverse=True):
+                ans+=i
+                s=s.replace(i,"",1)
+        return ans
