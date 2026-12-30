@@ -1,0 +1,8 @@
+class Solution(object):
+    def sortSentence(self, s):
+        arr=s.split()
+        arr.sort(key=lambda x: x[-1])
+        ans=[]
+        for i in arr:
+            ans.append(i[:-1])
+        return " ".join(ans)
