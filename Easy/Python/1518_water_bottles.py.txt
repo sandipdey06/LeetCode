@@ -1,0 +1,9 @@
+class Solution(object):
+    def numWaterBottles(self, numBottles, numExchange):
+        ans=numBottles
+        empty=numBottles
+        while empty>=numExchange:
+            new=empty//numExchange
+            ans+=new
+            empty=empty%numExchange+new
+        return ans
