@@ -1,0 +1,8 @@
+class Solution(object):
+    def commonChars(self, words):
+        ans=[]
+        for i in set(words[0]):
+            count=min(word.count(i) for word in words)
+            for j in range(count):
+                ans.append(i)
+        return ans
