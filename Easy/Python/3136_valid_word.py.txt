@@ -1,0 +1,15 @@
+class Solution(object):
+    def isValid(self, word):
+        if len(word)<=3:
+            return False
+        vowels="aeiouAEIOU"
+        v=False
+        c=False
+        for i in word:
+            if not i.isalnum():
+                return False
+            if i in vowels:
+                v=True
+            else:
+                c=True
+        return v and c
