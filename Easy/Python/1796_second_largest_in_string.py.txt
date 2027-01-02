@@ -1,0 +1,4 @@
+class Solution(object):
+    def secondHighest(self, s):
+        a=sorted(set(i for i in s if i.isdigit()))
+        return int(a[-2]) if len(a)>1 else -1
